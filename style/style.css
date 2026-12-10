@@ -5152,3 +5152,181 @@ body.nav-open .nav-overlay {
         font-size: 10px;
     }
 }
+
+/* =========================================================
+   Светлая тема — исправление жёстко заданных тёмных цветов
+   Этот блок намеренно находится в конце файла, чтобы
+   переопределять базовые стили только в светлой теме.
+   ========================================================= */
+
+[data-theme="light"] .hero,
+[data-theme="light"] .phone-hero {
+    background:
+        radial-gradient(520px 240px at 100% 0%, rgba(14, 165, 233, .09), transparent 72%),
+        linear-gradient(135deg, #ffffff 0%, #f1f6fc 100%);
+    border-color: var(--border-strong);
+}
+
+[data-theme="light"] .card {
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    border-color: var(--border);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .045);
+}
+
+[data-theme="light"] .card:hover {
+    border-color: rgba(14, 165, 233, .45);
+    box-shadow: 0 14px 30px rgba(15, 23, 42, .09);
+}
+
+[data-theme="light"] .card-model,
+[data-theme="light"] .card-price strong,
+[data-theme="light"] .phone-price strong,
+[data-theme="light"] .award-name b,
+[data-theme="light"] .ring-inner strong,
+[data-theme="light"] .rank-main b,
+[data-theme="light"] .winner-main b,
+[data-theme="light"] .modal-spec dd,
+[data-theme="light"] .score-num {
+    color: var(--text);
+}
+
+[data-theme="light"] .card-brand {
+    background: rgba(255, 255, 255, .94);
+    border-color: var(--accent-line);
+    color: #087eae;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, .06);
+}
+
+[data-theme="light"] .sort-field select,
+[data-theme="light"] .catalog-search,
+[data-theme="light"] .modal-card,
+[data-theme="light"] .modal-spec,
+[data-theme="light"] .field input,
+[data-theme="light"] .field textarea,
+[data-theme="light"] .field select,
+[data-theme="light"] .admin-search input,
+[data-theme="light"] .price-editor-row input {
+    background-color: #ffffff;
+    color: var(--text);
+    border-color: var(--border-strong);
+}
+
+[data-theme="light"] .modal-card {
+    background: #ffffff;
+    box-shadow: 0 24px 70px rgba(15, 23, 42, .2);
+}
+
+[data-theme="light"] .modal-specs {
+    background: var(--border);
+    border-color: var(--border);
+}
+
+[data-theme="light"] .hero-search {
+    background: rgba(255, 255, 255, .9);
+    border-color: var(--border-strong);
+}
+
+[data-theme="light"] .hero-search input,
+[data-theme="light"] .catalog-search input {
+    color: var(--text);
+}
+
+[data-theme="light"] .hero-search input::placeholder,
+[data-theme="light"] .catalog-search input::placeholder,
+[data-theme="light"] .header-search input::placeholder,
+[data-theme="light"] .sidebar-search input::placeholder,
+[data-theme="light"] .field input::placeholder,
+[data-theme="light"] .field textarea::placeholder {
+    color: #8291a8;
+}
+
+[data-theme="light"] .phone-price {
+    border-left-color: var(--border);
+}
+
+[data-theme="light"] .hero-meta {
+    border-top-color: var(--border);
+}
+
+[data-theme="light"] .storage-price-row,
+[data-theme="light"] .price-editor-row {
+    background: rgba(255, 255, 255, .72);
+}
+
+[data-theme="light"] .ring::after {
+    background: #ffffff;
+}
+
+[data-theme="light"] .ring {
+    background: conic-gradient(var(--accent) calc(var(--p) * 1%), #dce5f0 0);
+}
+
+[data-theme="light"] .picker-card,
+[data-theme="light"] .picker-step,
+[data-theme="light"] .contacts-card,
+[data-theme="light"] .contacts-banner,
+[data-theme="light"] .picker-cta {
+    background-color: var(--panel);
+}
+
+[data-theme="light"] .picker-card--top,
+[data-theme="light"] .contacts-card--accent,
+[data-theme="light"] .picker-cta {
+    background:
+        radial-gradient(500px 180px at 0% 0%, rgba(14, 165, 233, .07), transparent 72%),
+        var(--panel);
+}
+
+[data-theme="light"] .btn-ghost {
+    background: rgba(255, 255, 255, .8);
+    border-color: var(--border-strong);
+    color: var(--text);
+}
+
+[data-theme="light"] .btn-ghost:hover,
+[data-theme="light"] .chip,
+[data-theme="light"] .menu a:hover {
+    background: rgba(14, 165, 233, .07);
+}
+
+[data-theme="light"] .chip {
+    border-color: var(--border);
+    color: var(--muted);
+}
+
+[data-theme="light"] .menu a.active {
+    border-color: rgba(14, 165, 233, .2);
+}
+
+[data-theme="light"] .menu .count {
+    background: rgba(15, 23, 42, .055);
+}
+
+[data-theme="light"] .menu a.active .count {
+    background: rgba(14, 165, 233, .12);
+}
+
+[data-theme="light"] .phone-modal::backdrop {
+    background: rgba(15, 23, 42, .48);
+}
+
+[data-theme="light"] .modal-close {
+    background: rgba(255, 255, 255, .92);
+    border-color: var(--border);
+    color: var(--muted);
+}
+
+[data-theme="light"] .card-media {
+    border-bottom-color: var(--border);
+}
+
+[data-theme="light"] .nav-overlay {
+    background: rgba(15, 23, 42, .42);
+}
+
+@media (max-width: 900px) {
+    [data-theme="light"] .sidebar {
+        background: #ffffff;
+        box-shadow: 24px 0 55px rgba(15, 23, 42, .16);
+    }
+}
