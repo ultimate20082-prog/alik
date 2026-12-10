@@ -5447,3 +5447,29 @@ body.nav-open .nav-overlay {
 [data-theme="light"] .leader-simple-score small {
     color: #64748b;
 }
+
+
+/* Светлая тема — блок «Как это работает» на странице рейтингов */
+[data-theme="light"] .contact-panel {
+    background: linear-gradient(135deg, #ffffff 0%, #f4f8ff 100%);
+    border-color: #dce5f0;
+    box-shadow: 0 8px 26px rgba(15, 23, 42, .07);
+}
+
+[data-theme="light"] .contact-panel .contact-copy .eyebrow {
+    color: #0284c7;
+}
+
+[data-theme="light"] .contact-panel .contact-copy h2 {
+    color: #172033;
+}
+
+[data-theme="light"] .contact-panel .contact-copy p {
+    color: #526176;
+}
+
+[data-theme="light"] .contact-panel .btn-ghost {
+    color: #334155;
+    border-color: #cbd5e1;
+    background: #ffffff;
+}
