@@ -5361,3 +5361,89 @@ body.nav-open .nav-overlay {
 [data-theme="light"] .winner-arrow {
     color: #0284c7;
 }
+
+
+/* =========================================================
+   Светлая тема — читаемость страницы рейтингов
+   ========================================================= */
+
+[data-theme="light"] .rank-row,
+[data-theme="light"] .rank-table-wrap,
+[data-theme="light"] .leader-card,
+[data-theme="light"] .leader-simple {
+    background: linear-gradient(135deg, #ffffff 0%, #f7faff 100%);
+    border-color: var(--border);
+    box-shadow: 0 6px 20px rgba(15, 23, 42, .055);
+}
+
+[data-theme="light"] .rank-row:hover,
+[data-theme="light"] .rank-table tbody tr:hover {
+    background: #f0f7ff;
+    border-color: rgba(14, 165, 233, .4);
+}
+
+[data-theme="light"] .rank-main b,
+[data-theme="light"] .rank-model b,
+[data-theme="light"] .score-num,
+[data-theme="light"] .leader-title,
+[data-theme="light"] .leader-simple b,
+[data-theme="light"] .score-item-name {
+    color: #172033;
+}
+
+[data-theme="light"] .rank-main small,
+[data-theme="light"] .rank-model small,
+[data-theme="light"] .rank-score span,
+[data-theme="light"] .rank-table th,
+[data-theme="light"] .rank-table td,
+[data-theme="light"] .ranking-desc,
+[data-theme="light"] .leader-summary,
+[data-theme="light"] .score-item-name small {
+    color: #64748b;
+}
+
+[data-theme="light"] .rank-best {
+    background: #f1f5f9;
+    border-color: #d7e0ee;
+    color: #475569;
+}
+
+[data-theme="light"] .rank-table-wrap {
+    background: #ffffff;
+}
+
+[data-theme="light"] .rank-table th {
+    background: #f1f5f9;
+    border-bottom-color: #d7e0ee;
+}
+
+[data-theme="light"] .rank-table td {
+    border-bottom-color: #e2e8f0;
+}
+
+[data-theme="light"] .rank-model img {
+    background: #f1f5f9;
+}
+
+[data-theme="light"] .score-bar {
+    background: #dbe5f1;
+}
+
+[data-theme="light"] .leader-points li {
+    background: rgba(14, 165, 233, .08);
+    border-color: rgba(14, 165, 233, .2);
+    color: #17658a;
+}
+
+[data-theme="light"] .score-track {
+    background: #dbe5f1;
+}
+
+[data-theme="light"] .score-item-name {
+    color: #334155;
+}
+
+[data-theme="light"] .leader-simple-score,
+[data-theme="light"] .leader-simple-score small {
+    color: #64748b;
+}
